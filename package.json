@@ -1,0 +1,17 @@
+{
+  "name": "npmproject",
+  "version": "1.0.0",
+  "description": "java is the same as javascript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Micah Duff",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
